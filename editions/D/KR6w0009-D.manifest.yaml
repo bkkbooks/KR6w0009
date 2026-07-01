@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6w0009/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0009/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛性觀（前殘）
+  identifiers:
+    krp: KR6w0009
+    cbeta: D09n8790
+    cbeta_old_id: D09n8790
+    authorityid: CA0008008
+    json_key: D8790
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D09/D09n8790.xml
+    old_id: D09n8790
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 1, filename: KR6w0009_001-D.yaml, hash: 'sha256:01e5d43921fb663138e2f4e6291ba14bb787a6b51a05c82314f290ef86a472ea'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6w0009_001-D.markers.yaml, hash: 'sha256:7bcb5f47c27fa03f0348ae9bec99932241457050923d7966fdc09e7f1e026056'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0009_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 2654
+  label: ''
+  type: juan
+  level: 1
+hash: sha256:a4f06e8acb202bdfc3a565528e221a57eeeb4a9942f8b1b8efe30d178fc77c89
