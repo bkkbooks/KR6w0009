@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6w0009/v1
 canonical_location: https://kanripo.org/bkk/KR6w0009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛性觀（前殘）
   source:
@@ -18,9 +18,9 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 1, filename: KR6w0009_001.yaml, hash: 'sha256:01e5d43921fb663138e2f4e6291ba14bb787a6b51a05c82314f290ef86a472ea'}
+  - {seq: 1, filename: KR6w0009_001.yaml, hash: 'sha256:c3e779c888b2c200557b116e4802ee38f99e6b9c27c64a10dbf95cce271ad0d2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0009_001.markers.yaml, hash: 'sha256:bb8ec92979ad6fa349e2f60f85c2d21a415a11cc94440e73a4c1ab78bd0729a6'}
+  - {seq: 1, role: markers, filename: assets/KR6w0009_001.markers.yaml, hash: 'sha256:c68e842119374ad8295eb06f173554e57e78cd36615b869ee2a6369bc9a74564'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,4 +32,7 @@ table_of_contents:
   label: ''
   type: juan
   level: 1
-hash: sha256:abbd75df4bae552a597a8de29c7a5f98d651fc51d0473fb075d742479f6c953d
+hash: sha256:0e8faa692972157a8a0cd341cc39af9bdfa1c0c37aac3de7a8e0bbf18d2f31c6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
